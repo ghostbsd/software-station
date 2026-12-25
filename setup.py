@@ -57,7 +57,7 @@ setup(
     description="GhostBSD software manager",
     license='BSD',
     author='Eric Turgeon',
-    url='https://github/GhostBSD/software-station/',
+    url='https://github.com/GhostBSD/software-station/',
     packages=[],
     data_files=data_files,
     install_requires=['setuptools'],
